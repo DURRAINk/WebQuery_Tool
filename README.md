@@ -1,11 +1,11 @@
 # WebQuery (RAG-powered Web Query Tool)
 
-
+A Streamlit app that uses web to answer your questions through Generative AI
 ---
 
 ## 🚀 Features
 - Input one or more URLs and automatically ingest their content.
-- Build a vector store using embeddings (e.g., Hugging Face or OpenAI).
+- Built a vector store using embeddings using Hugging Face.
 - Ask natural language questions and receive answers backed by the ingested data.
 - Simple, interactive UI powered by Streamlit.
 
