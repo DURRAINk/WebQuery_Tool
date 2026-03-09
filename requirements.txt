@@ -1,0 +1,15 @@
+# Web UI
+streamlit>=1.32.0
+
+# LangChain core + community modules
+langchain==1.2.10
+langchain-community==0.4.1
+langchain-text-splitters>=0.0.1
+langchain-core==1.2.14
+langchain-huggingface>=0.0.3
+
+# Hugging Face client
+huggingface-hub>=0.20.0
+
+# Environment variables
+python-dotenv>=1.0.0
